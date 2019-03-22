@@ -11,3 +11,6 @@
 
 ### layout-var
     {layout:}
+
+### layout-append
+    {layout:set:append name='...'}...{/layout:set:append}
