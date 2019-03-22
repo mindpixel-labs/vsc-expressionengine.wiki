@@ -1,6 +1,6 @@
 ## Welcome to the vsc-expressionengine wiki!
 
-We have just recently ported our atom-expressionengine package over to a Visual Studio Code Extension. We are currently working on more updates and improvements to help improve your workflow while working in ExpressionEngine CMS.
+> We have just recently ported our atom-expressionengine package over to a Visual Studio Code Extension. We are currently working on more updates and improvements to help improve your workflow while working in ExpressionEngine CMS.
 
 The goal is to help ExpressionEngine developers work faster without having to type some of the various tags while providing nice syntax highlighting.
 
