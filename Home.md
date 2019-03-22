@@ -1,6 +1,8 @@
 ## Welcome to the vsc-expressionengine wiki!
 
-This package is to help ExpressionEngine developers work faster without having to type some of the various tags while providing nice syntax highlighting.
+We have just recently ported our atom-expressionengine package over to a Visual Studio Code Extension. We are currently working on more updates and improvements to help improve your workflow while working in ExpressionEngine CMS.
+
+The goal is to help ExpressionEngine developers work faster without having to type some of the various tags while providing nice syntax highlighting.
 
 While some tags do not exist in older versions, the syntax highlighting should still work in ExpressionEngine 2.x for standards like the **exp:channel:entries** tag etc.
 
