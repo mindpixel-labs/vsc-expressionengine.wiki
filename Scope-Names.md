@@ -1,3 +1,5 @@
+This is the current list of scope names to allow for customizing your colors within your editor and theme. There are plans to make them all more specific by tagging on additional scopes.
+
 Scope Name| Matches
 --- | ---
 ```punctuation.section.embedded.begin.php``` | `<?php ?>`
